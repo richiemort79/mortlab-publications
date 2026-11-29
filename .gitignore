@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*conflicted copy*
+*Conflicted copy*
+__pycache__/
+*.pyc
+*.tmp
+# built by the GitHub workflow
+index.html
+_site/

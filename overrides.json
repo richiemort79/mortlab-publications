@@ -1,0 +1,15 @@
+{
+  "_help": "Manual fixes applied on top of ORCID. 'hide': DOIs (or 'title:<start of title>') to leave out. 'show': DOIs that were hidden automatically (see 'hidden' in data/publications.json) but should be listed. 'replace_doi': wrong DOI on ORCID -> correct DOI. 'edit': DOI -> fields to overwrite (title, authors, journal, volume, issue, pages, year). 'add': extra entries not on ORCID, e.g. {\"title\": \"...\", \"authors\": \"...\", \"journal\": \"...\", \"year\": 2026, \"doi\": \"...\"}.",
+  "hide": [
+    "10.1101/2023.07.19.549653",
+    "10.1101/2023.01.27.525849",
+    "10.1242/dev.123729",
+    "title:Screening for genes involved in cilia formation"
+  ],
+  "show": [],
+  "replace_doi": {
+    "10.6084/m9.figshare.31037887": "10.1093/nar/gkag878"
+  },
+  "edit": {},
+  "add": []
+}
