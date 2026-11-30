@@ -168,9 +168,9 @@ TEMPLATE = """<!doctype html>
     font-size: 1rem; line-height: 1.65;
     min-height: 100vh; display: flex; flex-direction: column;
   }}
-  a {{ color: #00707f; text-decoration: none; }}
-  a:hover {{ color: #4dd0e1; }}
-  :focus-visible {{ outline: 2px solid #4dd0e1; outline-offset: 2px; }}
+  a {{ color: #046bd2; text-decoration: none; }}
+  a:hover {{ color: #045cb4; }}
+  :focus-visible {{ outline: 2px solid #046bd2; outline-offset: 2px; }}
   .wrap {{ max-width: 1240px; margin: 0 auto; padding: 0 20px; width: 100%; }}
 
   /* Header */
@@ -180,9 +180,9 @@ TEMPLATE = """<!doctype html>
   .site-title a, .site-title a:hover {{ color: #f0f0f0; }}
   .main-nav ul {{ list-style: none; margin: 0; padding: 0; display: flex; }}
   .main-nav a {{ display: block; padding: 0 1em; line-height: 80px; color: #f0f0f0; transition: color .2s linear; }}
-  .main-nav a:hover {{ color: #4dd0e1; }}
+  .main-nav a:hover {{ color: #045cb4; }}
   .main-nav a.active {{ color: #f0f0f0; }}
-  .main-nav a.active:hover {{ color: #4dd0e1; }}
+  .main-nav a.active:hover {{ color: #045cb4; }}
   .menu-toggle {{ display: none; background: none; border: 0; padding: 8px; margin-right: -8px; color: #f0f0f0; cursor: pointer; }}
   .menu-toggle svg {{ width: 20px; height: 20px; fill: currentColor; display: block; }}
   .menu-toggle .icon-close {{ display: none; }}
@@ -194,8 +194,8 @@ TEMPLATE = """<!doctype html>
     .main-nav {{ display: none; position: absolute; top: 100%; left: 0; right: 0; z-index: 50; background: #ffffff; }}
     .main-nav.open {{ display: block; }}
     .main-nav ul {{ flex-direction: column; padding: 0; }}
-    .main-nav a, .main-nav a.active {{ line-height: 3; padding: 0 20px; color: #00707f; }}
-    .main-nav a:hover, .main-nav a.active {{ background: #f0f5fa; color: #00707f; }}
+    .main-nav a, .main-nav a.active {{ line-height: 3; padding: 0 20px; color: #045cb4; }}
+    .main-nav a:hover, .main-nav a.active {{ background: #f0f5fa; color: #045cb4; }}
   }}
 
   /* Content */
